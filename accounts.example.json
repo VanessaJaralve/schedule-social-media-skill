@@ -1,0 +1,29 @@
+{
+  "defaultTimezone": "+08:00",
+  "accounts": [
+    {
+      "name": "My Brand — Facebook Page",
+      "platform": "facebook_page",
+      "method": "meta-cli",
+      "notes": "Uses FACEBOOK_PAGE_ID from .env. Supports native scheduling (10 min to 30 days ahead)."
+    },
+    {
+      "name": "My Brand — Instagram Business",
+      "platform": "instagram_business",
+      "method": "meta-cli",
+      "notes": "Uses INSTAGRAM_ACCOUNT_ID from .env. Publishes immediately via API (requires public image URL)."
+    },
+    {
+      "name": "Personal Facebook (Creator Dashboard)",
+      "platform": "facebook_personal",
+      "method": "browser",
+      "notes": "Scheduled via Facebook Creator Dashboard -> Content Library -> + Create."
+    },
+    {
+      "name": "Personal Instagram",
+      "platform": "instagram_personal",
+      "method": "browser",
+      "notes": "Scheduled or posted via Instagram web UI."
+    }
+  ]
+}

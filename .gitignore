@@ -1,0 +1,10 @@
+# Secrets & personal account configuration — NEVER commit these
+.env
+.env.*
+!.env.example
+accounts.json
+
+# OS & Node artifacts
+.DS_Store
+node_modules/
+*.log
